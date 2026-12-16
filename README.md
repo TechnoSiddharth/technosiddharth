@@ -52,11 +52,14 @@ A responsive eCommerce platform featuring product management, dynamic variations
 
 ### 🏋️ [Gym Management System](https://github.com/TechnoSiddharth/gym-management-system)
 
-A Python-based management system featuring role-based access, CRUD operations, MySQL database integration, and file handling.
+A Python and MySQL-based management application featuring administrator authentication, CRUD operations, member and trainer management, membership plans, and secure database integration.
 
-**Tech:** Python, MySQL
+Originally developed as a Class 12 academic project and later reconstructed with improved programming practices.
+
+**Tech:** Python, MySQL, SQL
 
 [View Repository](https://github.com/TechnoSiddharth/gym-management-system)
+
 
 
 ## 🎓 Education
