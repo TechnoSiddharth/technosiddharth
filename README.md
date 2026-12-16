@@ -30,22 +30,34 @@ I'm a passionate developer with 4+ years of hands-on experience in web developme
 
 ## 📂 Featured Projects
 
-### 🤖 AI-Powered Prospecting & Data Intelligence Agent
+### 🤖 [AI-Powered Prospecting & Data Intelligence Agent](https://github.com/TechnoSiddharth/ai-prospecting-agent)
+
 An intelligent automation system for business research, data extraction, lead qualification, and CRM integration.
 
 **Tech:** n8n, Docker, LLMs, REST APIs
 
-### 🛒 Banaraswala - E-Commerce Platform
+[View Repository](https://github.com/TechnoSiddharth/ai-prospecting-agent)
+
+---
+
+### 🛒 [Banaraswala - E-Commerce Platform](https://github.com/TechnoSiddharth/banaraswala-ecommerce)
+
 A responsive eCommerce platform featuring product management, dynamic variations, customized checkout, and Razorpay integration.
 
 **Tech:** WordPress, WooCommerce, HTML, CSS, PHP
 
-[Visit Website](https://banaraswala.online)
+[View Repository](https://github.com/TechnoSiddharth/banaraswala-ecommerce) | [Visit Website](https://banaraswala.online)
 
-### 🏋️ Gym Management System
+---
+
+### 🏋️ [Gym Management System](https://github.com/TechnoSiddharth/gym-management-system)
+
 A Python-based management system featuring role-based access, CRUD operations, MySQL database integration, and file handling.
 
 **Tech:** Python, MySQL
+
+[View Repository](https://github.com/TechnoSiddharth/gym-management-system)
+
 
 ## 🎓 Education
 
